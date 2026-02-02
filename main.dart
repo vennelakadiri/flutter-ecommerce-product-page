@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 void main() {
-  runApp(MyApp()); // removed const (very common human thing)
+  runApp(MyApp()); 
 }
 class MyApp extends StatelessWidget {
   MyApp({super.key});
@@ -108,7 +108,7 @@ class _ProductPageState extends State<ProductPage> {
                 }).toList(),
                 onChanged: (value) {
                   setState(() {
-                    qty = value ?? 1; // small defensive coding
+                    qty = value ?? 1; 
                   });
                 },
               ),
